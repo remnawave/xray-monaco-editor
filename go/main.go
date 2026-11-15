@@ -25,14 +25,20 @@ var geoipRaw []byte
 //go:embed assets/geosite.dat
 var geositeRaw []byte
 
+type sizedReader struct{ *bytes.Reader }
+
+func (sizedReader) Close() error { return nil }
+
 func main() {
 	filesystem.NewFileReader = func(path string) (io.ReadCloser, error) {
+		// sizedReader keeps bytes.Reader's Size() visible to
+		// filesystem.OpenAsset, which cannot os.Stat in the browser.
 		if strings.HasSuffix(path, "geoip.dat") {
-			return io.NopCloser(bytes.NewReader(geoipRaw)), nil
+			return sizedReader{bytes.NewReader(geoipRaw)}, nil
 		}
 
 		if strings.HasSuffix(path, "geosite.dat") {
-			return io.NopCloser(bytes.NewReader(geositeRaw)), nil
+			return sizedReader{bytes.NewReader(geositeRaw)}, nil
 		}
 
 		return nil, errors.New(path + " cannot be opened in the browser")
@@ -173,7 +179,7 @@ EncRJJEl8/Q4jzWq+/JOGQVf6ds=
 // only serve the two .dat files embedded into this binary. Rules referencing
 // anything else are stripped before the config reaches xray-core.
 //
-// Rule lists reachable from a JSON config in xray-core v26.7.28:
+// Rule lists reachable from a JSON config in xray-core v26.11.9:
 //
 //	routing.rules[].domain / .domains / .ip / .source / .sourceIP / .localIP
 //	dns.servers[].domains / .expectIPs / .expectedIPs / .unexpectedIPs

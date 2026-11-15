@@ -1,5 +1,5 @@
 diff --git a/app/commander/commander.go b/app/commander/commander.go
-index ac7bd83..95ca733 100644
+index ac7bd835..95ca7333 100644
 --- a/app/commander/commander.go
 +++ b/app/commander/commander.go
 @@ -1,3 +1,6 @@
@@ -10,7 +10,7 @@ index ac7bd83..95ca733 100644
  
  import (
 diff --git a/app/dispatcher/default.go b/app/dispatcher/default.go
-index f6cfd76..f049188 100644
+index cae97351..e11685e6 100644
 --- a/app/dispatcher/default.go
 +++ b/app/dispatcher/default.go
 @@ -1,3 +1,6 @@
@@ -22,7 +22,7 @@ index f6cfd76..f049188 100644
  import (
 diff --git a/app/dispatcher/dispatcher_wasm.go b/app/dispatcher/dispatcher_wasm.go
 new file mode 100644
-index 0000000..747b582
+index 00000000..747b582b
 --- /dev/null
 +++ b/app/dispatcher/dispatcher_wasm.go
 @@ -0,0 +1,35 @@
@@ -62,7 +62,7 @@ index 0000000..747b582
 +	}))
 +}
 diff --git a/app/dispatcher/fakednssniffer.go b/app/dispatcher/fakednssniffer.go
-index bed9087..78b4406 100644
+index 9476288c..e6121992 100644
 --- a/app/dispatcher/fakednssniffer.go
 +++ b/app/dispatcher/fakednssniffer.go
 @@ -1,3 +1,6 @@
@@ -73,7 +73,7 @@ index bed9087..78b4406 100644
  
  import (
 diff --git a/app/dispatcher/sniffer.go b/app/dispatcher/sniffer.go
-index d6acf0d..9d25d12 100644
+index d6acf0d9..9d25d124 100644
 --- a/app/dispatcher/sniffer.go
 +++ b/app/dispatcher/sniffer.go
 @@ -1,3 +1,6 @@
@@ -84,7 +84,7 @@ index d6acf0d..9d25d12 100644
  
  import (
 diff --git a/app/log/command/command.go b/app/log/command/command.go
-index 2df8ce6..7c6113f 100644
+index 2df8ce6d..7c6113fb 100644
 --- a/app/log/command/command.go
 +++ b/app/log/command/command.go
 @@ -1,3 +1,6 @@
@@ -95,7 +95,7 @@ index 2df8ce6..7c6113f 100644
  
  import (
 diff --git a/app/metrics/metrics.go b/app/metrics/metrics.go
-index 6d1cff7..48143aa 100644
+index 6d1cff72..48143aa3 100644
 --- a/app/metrics/metrics.go
 +++ b/app/metrics/metrics.go
 @@ -1,3 +1,6 @@
@@ -106,7 +106,7 @@ index 6d1cff7..48143aa 100644
  
  import (
 diff --git a/app/observatory/command/command.go b/app/observatory/command/command.go
-index f9bb58e..965bb2b 100644
+index f9bb58e3..965bb2b5 100644
 --- a/app/observatory/command/command.go
 +++ b/app/observatory/command/command.go
 @@ -1,3 +1,6 @@
@@ -117,7 +117,7 @@ index f9bb58e..965bb2b 100644
  
  import (
 diff --git a/app/observatory/observer.go b/app/observatory/observer.go
-index 80d81e2..de9b304 100644
+index 29cc86f6..893101d9 100644
 --- a/app/observatory/observer.go
 +++ b/app/observatory/observer.go
 @@ -1,3 +1,6 @@
@@ -128,7 +128,7 @@ index 80d81e2..de9b304 100644
  
  import (
 diff --git a/app/proxyman/command/command.go b/app/proxyman/command/command.go
-index 217b2b4..0aaae89 100644
+index 217b2b4f..0aaae899 100644
 --- a/app/proxyman/command/command.go
 +++ b/app/proxyman/command/command.go
 @@ -1,3 +1,6 @@
@@ -140,7 +140,7 @@ index 217b2b4..0aaae89 100644
  import (
 diff --git a/app/proxyman/handler_wasm.go b/app/proxyman/handler_wasm.go
 new file mode 100644
-index 0000000..fc5dd19
+index 00000000..fc5dd195
 --- /dev/null
 +++ b/app/proxyman/handler_wasm.go
 @@ -0,0 +1,18 @@
@@ -163,7 +163,7 @@ index 0000000..fc5dd19
 +	return nil
 +}
 diff --git a/app/proxyman/inbound/always.go b/app/proxyman/inbound/always.go
-index 462f894..4c83b78 100644
+index 70edbef6..bb6f335d 100644
 --- a/app/proxyman/inbound/always.go
 +++ b/app/proxyman/inbound/always.go
 @@ -1,3 +1,6 @@
@@ -174,7 +174,7 @@ index 462f894..4c83b78 100644
  
  import (
 diff --git a/app/proxyman/inbound/inbound.go b/app/proxyman/inbound/inbound.go
-index cec93dd..72e3029 100644
+index 62b2a7ce..dc98fb7a 100644
 --- a/app/proxyman/inbound/inbound.go
 +++ b/app/proxyman/inbound/inbound.go
 @@ -1,3 +1,6 @@
@@ -185,7 +185,7 @@ index cec93dd..72e3029 100644
  
  import (
 diff --git a/app/proxyman/inbound/worker.go b/app/proxyman/inbound/worker.go
-index b91c9ec..ccc3975 100644
+index 4a3bb6d5..10aafff0 100644
 --- a/app/proxyman/inbound/worker.go
 +++ b/app/proxyman/inbound/worker.go
 @@ -1,3 +1,6 @@
@@ -196,7 +196,7 @@ index b91c9ec..ccc3975 100644
  
  import (
 diff --git a/app/proxyman/outbound/handler.go b/app/proxyman/outbound/handler.go
-index 2fe0fec..4d509bd 100644
+index 4c3b16a1..e075f2a3 100644
 --- a/app/proxyman/outbound/handler.go
 +++ b/app/proxyman/outbound/handler.go
 @@ -1,3 +1,6 @@
@@ -207,7 +207,7 @@ index 2fe0fec..4d509bd 100644
  
  import (
 diff --git a/app/proxyman/outbound/outbound.go b/app/proxyman/outbound/outbound.go
-index d865428..46a87e1 100644
+index d8654288..46a87e1c 100644
 --- a/app/proxyman/outbound/outbound.go
 +++ b/app/proxyman/outbound/outbound.go
 @@ -1,3 +1,6 @@
@@ -219,7 +219,7 @@ index d865428..46a87e1 100644
  import (
 diff --git a/app/proxyman/outbound/outbound_wasm.go b/app/proxyman/outbound/outbound_wasm.go
 new file mode 100644
-index 0000000..1bbf263
+index 00000000..1bbf263b
 --- /dev/null
 +++ b/app/proxyman/outbound/outbound_wasm.go
 @@ -0,0 +1,28 @@
@@ -252,7 +252,7 @@ index 0000000..1bbf263
 +	}))
 +}
 diff --git a/app/stats/command/command.go b/app/stats/command/command.go
-index aa7d660..b4b0b95 100644
+index aa7d6600..b4b0b951 100644
 --- a/app/stats/command/command.go
 +++ b/app/stats/command/command.go
 @@ -1,3 +1,6 @@
@@ -263,7 +263,7 @@ index aa7d660..b4b0b95 100644
  
  import (
 diff --git a/common/common.go b/common/common.go
-index f013424..6828e45 100644
+index f0134243..6828e457 100644
 --- a/common/common.go
 +++ b/common/common.go
 @@ -155,6 +155,9 @@ func GetModuleName(pathToProjectRoot string) (string, error) {
@@ -276,8 +276,61 @@ index f013424..6828e45 100644
  // CloseIfExists call obj.Close() if obj is not nil.
  func CloseIfExists(obj any) error {
  	if obj != nil {
+diff --git a/common/platform/filesystem/file.go b/common/platform/filesystem/file.go
+index 55c0e936..0a67d294 100644
+--- a/common/platform/filesystem/file.go
++++ b/common/platform/filesystem/file.go
+@@ -1,10 +1,12 @@
+ package filesystem
+ 
+ import (
++	"bytes"
+ 	"errors"
+ 	"io"
+ 	"os"
+ 	"path/filepath"
++	"runtime"
+ 	"strings"
+ 
+ 	"github.com/xtls/xray-core/common/buf"
+@@ -33,7 +35,22 @@ func OpenAsset(file string) (io.ReadCloser, int64, error) {
+ 		return nil, 0, err
+ 	}
+ 	r, err := NewFileReader(path)
+-	return r, info.Size(), err
++	if err != nil {
++		return nil, 0, err
++	}
++	if info == nil {
++		// browser: no os.Stat, take the size from the in-memory reader
++		if s, ok := r.(interface{ Size() int64 }); ok {
++			return r, s.Size(), nil
++		}
++		defer r.Close()
++		b, err := buf.ReadAllToBytes(r)
++		if err != nil {
++			return nil, 0, err
++		}
++		return io.NopCloser(bytes.NewReader(b)), int64(len(b)), nil
++	}
++	return r, info.Size(), nil
+ }
+ 
+ func ResolveAsset(file string) (string, error) {
+@@ -50,6 +67,11 @@ func getAssetFileLocation(file string) (string, os.FileInfo, error) {
+ 		return "", nil, err
+ 	}
+ 	path := platform.GetAssetLocation(local)
++	if runtime.GOOS == "js" {
++		// os.Stat is not implemented in the browser; assets are served
++		// from memory via the NewFileReader override in main.go
++		return path, nil, nil
++	}
+ 	info, err := os.Stat(path)
+ 	if err != nil {
+ 		return "", nil, err
 diff --git a/common/utils/unixsocket.go b/common/utils/unixsocket.go
-index 8bb156c..b931bdf 100644
+index 8bb156c6..b931bdf6 100644
 --- a/common/utils/unixsocket.go
 +++ b/common/utils/unixsocket.go
 @@ -4,7 +4,8 @@ import (
@@ -299,59 +352,8 @@ index 8bb156c..b931bdf 100644
  		copy(fullAddr, path[1:])
  		return string(fullAddr)
  	}
-diff --git a/infra/conf/shadowsocks.go b/infra/conf/shadowsocks.go
-index 2cfc095..fc96ab2 100644
---- a/infra/conf/shadowsocks.go
-+++ b/infra/conf/shadowsocks.go
-@@ -3,7 +3,6 @@ package conf
- import (
- 	"strings"
- 
--	"github.com/sagernet/sing-shadowsocks/shadowaead_2022"
- 	C "github.com/sagernet/sing/common"
- 	"github.com/xtls/xray-core/common/errors"
- 	"github.com/xtls/xray-core/common/protocol"
-@@ -14,6 +13,12 @@ import (
- 	"google.golang.org/protobuf/proto"
- )
- 
-+var aeadList = []string{
-+	"2022-blake3-aes-128-gcm",
-+	"2022-blake3-aes-256-gcm",
-+	"2022-blake3-chacha20-poly1305",
-+}
-+
- func cipherFromString(c string) shadowsocks.CipherType {
- 	switch strings.ToLower(c) {
- 	case "aes-128-gcm", "aead_aes_128_gcm":
-@@ -57,7 +62,7 @@ func (v *ShadowsocksServerConfig) Build() (proto.Message, error) {
- 		v.Users = v.Clients
- 	}
- 
--	if C.Contains(shadowaead_2022.List, v.Cipher) {
-+	if C.Contains(aeadList, v.Cipher) {
- 		return buildShadowsocks2022(v)
- 	}
- 
-@@ -218,7 +223,7 @@ func (v *ShadowsocksClientConfig) Build() (proto.Message, error) {
- 
- 	if len(v.Servers) == 1 {
- 		server := v.Servers[0]
--		if C.Contains(shadowaead_2022.List, server.Cipher) {
-+		if C.Contains(aeadList, server.Cipher) {
- 			if server.Address == nil {
- 				return nil, errors.New("Shadowsocks server address is not set.")
- 			}
-@@ -240,7 +245,7 @@ func (v *ShadowsocksClientConfig) Build() (proto.Message, error) {
- 
- 	config := new(shadowsocks.ClientConfig)
- 	for _, server := range v.Servers {
--		if C.Contains(shadowaead_2022.List, server.Cipher) {
-+		if C.Contains(aeadList, server.Cipher) {
- 			return nil, errors.New("Shadowsocks 2022 accept no multi servers")
- 		}
- 		if server.Address == nil {
 diff --git a/infra/conf/transport_security.go b/infra/conf/transport_security.go
+index 00e5387a..72efe48c 100644
 --- a/infra/conf/transport_security.go
 +++ b/infra/conf/transport_security.go
 @@ -9,8 +9,8 @@ import (
@@ -359,7 +361,7 @@ diff --git a/infra/conf/transport_security.go b/infra/conf/transport_security.go
  	"strconv"
  	"strings"
 -	"syscall"
-
+ 
 +	"github.com/xtls/xray-core/common"
  	"github.com/xtls/xray-core/common/errors"
  	"github.com/xtls/xray-core/common/net"
@@ -373,7 +375,7 @@ diff --git a/infra/conf/transport_security.go b/infra/conf/transport_security.go
  					copy(fullAddr, s[1:])
  					s = string(fullAddr)
  				}
-@@ -336,13 +336,13 @@ func (c *TLSConfig) Build() (proto.Message, error) {
+@@ -337,13 +337,13 @@ func (c *TLSConfig) Build() (proto.Message, error) {
  	if c.ALPN != nil && len(*c.ALPN) > 0 {
  		config.NextProtocol = []string(*c.ALPN)
  	}
@@ -395,7 +397,7 @@ diff --git a/infra/conf/transport_security.go b/infra/conf/transport_security.go
  		config.CurvePreferences = []string(*c.CurvePreferences)
  	}
 diff --git a/infra/conf/trojan.go b/infra/conf/trojan.go
-index 0848137..b302d1c 100644
+index 08481372..b302d1c6 100644
 --- a/infra/conf/trojan.go
 +++ b/infra/conf/trojan.go
 @@ -6,8 +6,8 @@ import (
@@ -418,7 +420,7 @@ index 0848137..b302d1c 100644
  					fb.Dest = string(fullAddr)
  				}
 diff --git a/infra/conf/vless.go b/infra/conf/vless.go
-index 1c8abab..cd616ed 100644
+index 1e435d90..c045ffbf 100644
 --- a/infra/conf/vless.go
 +++ b/infra/conf/vless.go
 @@ -7,8 +7,8 @@ import (
@@ -441,7 +443,7 @@ index 1c8abab..cd616ed 100644
  					fb.Dest = string(fullAddr)
  				}
 diff --git a/proxy/shadowsocks/client.go b/proxy/shadowsocks/client.go
-index 29cb045..1d6f658 100644
+index 02ec7257..732532a2 100644
 --- a/proxy/shadowsocks/client.go
 +++ b/proxy/shadowsocks/client.go
 @@ -1,3 +1,6 @@
@@ -452,7 +454,7 @@ index 29cb045..1d6f658 100644
  
  import (
 diff --git a/proxy/shadowsocks/protocol.go b/proxy/shadowsocks/protocol.go
-index 88006cd..241f596 100644
+index 354983f6..e6a6a219 100644
 --- a/proxy/shadowsocks/protocol.go
 +++ b/proxy/shadowsocks/protocol.go
 @@ -1,3 +1,6 @@
@@ -463,7 +465,7 @@ index 88006cd..241f596 100644
  
  import (
 diff --git a/proxy/shadowsocks/server.go b/proxy/shadowsocks/server.go
-index 360ea38..f84b0d6 100644
+index 7c965b9f..b2dabc8f 100644
 --- a/proxy/shadowsocks/server.go
 +++ b/proxy/shadowsocks/server.go
 @@ -1,3 +1,6 @@
@@ -474,7 +476,7 @@ index 360ea38..f84b0d6 100644
  
  import (
 diff --git a/proxy/shadowsocks_2022/inbound.go b/proxy/shadowsocks_2022/inbound.go
-index edf9857..d98736e 100644
+index 713c05d7..5ef7ab13 100644
 --- a/proxy/shadowsocks_2022/inbound.go
 +++ b/proxy/shadowsocks_2022/inbound.go
 @@ -1,3 +1,6 @@
@@ -485,7 +487,7 @@ index edf9857..d98736e 100644
  
  import (
 diff --git a/proxy/shadowsocks_2022/inbound_multi.go b/proxy/shadowsocks_2022/inbound_multi.go
-index d6d68c0..db0c099 100644
+index 185e0619..1b7afb63 100644
 --- a/proxy/shadowsocks_2022/inbound_multi.go
 +++ b/proxy/shadowsocks_2022/inbound_multi.go
 @@ -1,3 +1,6 @@
@@ -496,7 +498,7 @@ index d6d68c0..db0c099 100644
  
  import (
 diff --git a/proxy/shadowsocks_2022/inbound_relay.go b/proxy/shadowsocks_2022/inbound_relay.go
-index 4ca5e20..8751496 100644
+index f92ce225..62d55a46 100644
 --- a/proxy/shadowsocks_2022/inbound_relay.go
 +++ b/proxy/shadowsocks_2022/inbound_relay.go
 @@ -1,3 +1,6 @@
@@ -507,7 +509,7 @@ index 4ca5e20..8751496 100644
  
  import (
 diff --git a/proxy/shadowsocks_2022/outbound.go b/proxy/shadowsocks_2022/outbound.go
-index f119595..5963ee9 100644
+index c7ee1e27..b77eb83b 100644
 --- a/proxy/shadowsocks_2022/outbound.go
 +++ b/proxy/shadowsocks_2022/outbound.go
 @@ -1,3 +1,6 @@
@@ -518,10 +520,10 @@ index f119595..5963ee9 100644
  
  import (
 diff --git a/proxy/vless/outbound/outbound.go b/proxy/vless/outbound/outbound.go
-index ac087c6..a6931e0 100644
+index 3f6b4b19..6a2a171f 100644
 --- a/proxy/vless/outbound/outbound.go
 +++ b/proxy/vless/outbound/outbound.go
-@@ -13,7 +13,6 @@ import (
+@@ -11,7 +11,6 @@ import (
  
  	utls "github.com/refraction-networking/utls"
  	proxymanConfig "github.com/xtls/xray-core/app/proxyman"
@@ -529,7 +531,7 @@ index ac087c6..a6931e0 100644
  	"github.com/xtls/xray-core/app/reverse"
  	"github.com/xtls/xray-core/common"
  	"github.com/xtls/xray-core/common/buf"
-@@ -472,7 +471,7 @@ func (r *Reverse) monitor() error {
+@@ -460,7 +459,7 @@ func (r *Reverse) monitor() error {
  			ctx := session.ContextWithOutbounds(r.ctx, []*session.Outbound{{
  				Target: net.Destination{Address: net.DomainAddress("v1.rvs.cool")},
  			}})
@@ -539,7 +541,7 @@ index ac087c6..a6931e0 100644
  			common.Interrupt(reader2)
  		}()
 diff --git a/transport/internet/filelocker_other.go b/transport/internet/filelocker_other.go
-index 36d937c..7e2dea2 100644
+index 36d937c1..7e2dea20 100644
 --- a/transport/internet/filelocker_other.go
 +++ b/transport/internet/filelocker_other.go
 @@ -1,5 +1,5 @@
@@ -552,7 +554,7 @@ index 36d937c..7e2dea2 100644
  
 diff --git a/transport/internet/filelocker_wasm.go b/transport/internet/filelocker_wasm.go
 new file mode 100644
-index 0000000..152df97
+index 00000000..152df97f
 --- /dev/null
 +++ b/transport/internet/filelocker_wasm.go
 @@ -0,0 +1,14 @@
@@ -571,7 +573,7 @@ index 0000000..152df97
 +	panic("unimplemented")
 +}
 diff --git a/transport/internet/grpc/dial.go b/transport/internet/grpc/dial.go
-index 4883f30..1b19e2c 100644
+index bb65041a..c3ca2a42 100644
 --- a/transport/internet/grpc/dial.go
 +++ b/transport/internet/grpc/dial.go
 @@ -1,3 +1,6 @@
@@ -582,7 +584,7 @@ index 4883f30..1b19e2c 100644
  
  import (
 diff --git a/transport/internet/grpc/hub.go b/transport/internet/grpc/hub.go
-index 91bd2ab..3a99d2e 100644
+index d8c35bc4..6ee3d83f 100644
 --- a/transport/internet/grpc/hub.go
 +++ b/transport/internet/grpc/hub.go
 @@ -1,3 +1,6 @@
@@ -593,7 +595,7 @@ index 91bd2ab..3a99d2e 100644
  
  import (
 diff --git a/transport/internet/httpupgrade/dialer.go b/transport/internet/httpupgrade/dialer.go
-index 571797f..62b18c2 100644
+index cf244b38..07380943 100644
 --- a/transport/internet/httpupgrade/dialer.go
 +++ b/transport/internet/httpupgrade/dialer.go
 @@ -1,3 +1,6 @@
@@ -604,7 +606,7 @@ index 571797f..62b18c2 100644
  
  import (
 diff --git a/transport/internet/httpupgrade/hub.go b/transport/internet/httpupgrade/hub.go
-index cb9a79d..ddd3169 100644
+index 2e968840..6c2352cb 100644
 --- a/transport/internet/httpupgrade/hub.go
 +++ b/transport/internet/httpupgrade/hub.go
 @@ -1,3 +1,6 @@
@@ -615,7 +617,7 @@ index cb9a79d..ddd3169 100644
  
  import (
 diff --git a/transport/internet/kcp/dialer.go b/transport/internet/kcp/dialer.go
-index 175998e..177a0ff 100644
+index 443befc7..a6a25942 100644
 --- a/transport/internet/kcp/dialer.go
 +++ b/transport/internet/kcp/dialer.go
 @@ -1,3 +1,6 @@
@@ -626,7 +628,7 @@ index 175998e..177a0ff 100644
  
  import (
 diff --git a/transport/internet/kcp/listener.go b/transport/internet/kcp/listener.go
-index d2d28ae..97336bc 100644
+index d2d28aed..97336bc4 100644
 --- a/transport/internet/kcp/listener.go
 +++ b/transport/internet/kcp/listener.go
 @@ -1,3 +1,6 @@
@@ -637,7 +639,7 @@ index d2d28ae..97336bc 100644
  
  import (
 diff --git a/transport/internet/splithttp/dialer.go b/transport/internet/splithttp/dialer.go
-index 817d935..3cdfd89 100644
+index b52f5a71..ebbe466c 100644
 --- a/transport/internet/splithttp/dialer.go
 +++ b/transport/internet/splithttp/dialer.go
 @@ -1,3 +1,6 @@
@@ -648,7 +650,7 @@ index 817d935..3cdfd89 100644
  
  import (
 diff --git a/transport/internet/splithttp/hub.go b/transport/internet/splithttp/hub.go
-index 557f8a5..d47dc2a 100644
+index 5ec3173d..b1593d28 100644
 --- a/transport/internet/splithttp/hub.go
 +++ b/transport/internet/splithttp/hub.go
 @@ -1,3 +1,6 @@
@@ -659,7 +661,7 @@ index 557f8a5..d47dc2a 100644
  
  import (
 diff --git a/transport/internet/splithttp/upload_queue.go b/transport/internet/splithttp/upload_queue.go
-index 8f4a076..2e6e259 100644
+index 8f4a0764..2e6e259e 100644
 --- a/transport/internet/splithttp/upload_queue.go
 +++ b/transport/internet/splithttp/upload_queue.go
 @@ -1,3 +1,6 @@
@@ -670,7 +672,7 @@ index 8f4a076..2e6e259 100644
  
  // upload_queue is a specialized priorityqueue + channel to reorder generic
 diff --git a/transport/internet/system_listener.go b/transport/internet/system_listener.go
-index 1999953..7505206 100644
+index b651796d..aae3ca5a 100644
 --- a/transport/internet/system_listener.go
 +++ b/transport/internet/system_listener.go
 @@ -10,6 +10,7 @@ import (
@@ -681,7 +683,7 @@ index 1999953..7505206 100644
  	"github.com/xtls/xray-core/common/errors"
  	"github.com/xtls/xray-core/common/net"
  )
-@@ -119,8 +120,9 @@ func (dl *DefaultListener) Listen(ctx context.Context, addr net.Addr, sockopt *S
+@@ -120,8 +121,9 @@ func (dl *DefaultListener) Listen(ctx context.Context, addr net.Addr, sockopt *S
  		if (runtime.GOOS == "linux" || runtime.GOOS == "android") && address[0] == '@' {
  			// linux abstract unix domain socket is lockfree
  			if len(address) > 1 && address[1] == '@' {
@@ -693,7 +695,7 @@ index 1999953..7505206 100644
  				address = string(fullAddr)
  			}
 diff --git a/transport/internet/tcp/dialer.go b/transport/internet/tcp/dialer.go
-index 92fa755..c503bcf 100644
+index 47779c74..1878dceb 100644
 --- a/transport/internet/tcp/dialer.go
 +++ b/transport/internet/tcp/dialer.go
 @@ -1,3 +1,6 @@
@@ -704,7 +706,7 @@ index 92fa755..c503bcf 100644
  
  import (
 diff --git a/transport/internet/tcp/hub.go b/transport/internet/tcp/hub.go
-index ede9749..0024eb6 100644
+index 92eb6e63..3e3cd351 100644
 --- a/transport/internet/tcp/hub.go
 +++ b/transport/internet/tcp/hub.go
 @@ -1,3 +1,6 @@
@@ -715,7 +717,7 @@ index ede9749..0024eb6 100644
  
  import (
 diff --git a/transport/internet/udp/dialer.go b/transport/internet/udp/dialer.go
-index a81d222..c9618b5 100644
+index 538c7888..331496aa 100644
 --- a/transport/internet/udp/dialer.go
 +++ b/transport/internet/udp/dialer.go
 @@ -1,3 +1,6 @@
@@ -726,7 +728,7 @@ index a81d222..c9618b5 100644
  
  import (
 diff --git a/transport/internet/udp/hub.go b/transport/internet/udp/hub.go
-index 5d29d20..b465f19 100644
+index 9ea55319..2f714e48 100644
 --- a/transport/internet/udp/hub.go
 +++ b/transport/internet/udp/hub.go
 @@ -1,3 +1,6 @@
@@ -737,7 +739,7 @@ index 5d29d20..b465f19 100644
  
  import (
 diff --git a/transport/internet/websocket/dialer.go b/transport/internet/websocket/dialer.go
-index 8e295da..8ae74c2 100644
+index 0e04505b..391f7b8b 100644
 --- a/transport/internet/websocket/dialer.go
 +++ b/transport/internet/websocket/dialer.go
 @@ -1,3 +1,6 @@
@@ -748,7 +750,7 @@ index 8e295da..8ae74c2 100644
  
  import (
 diff --git a/transport/internet/websocket/hub.go b/transport/internet/websocket/hub.go
-index 42dba88..3c12c76 100644
+index db1cc7c3..5c9ee6d4 100644
 --- a/transport/internet/websocket/hub.go
 +++ b/transport/internet/websocket/hub.go
 @@ -1,3 +1,6 @@
@@ -758,27 +760,3 @@ index 42dba88..3c12c76 100644
  package websocket
  
  import (
-diff --git a/common/platform/filesystem/file.go b/common/platform/filesystem/file.go
-index d9d1d39f..21ebb529 100644
---- a/common/platform/filesystem/file.go
-+++ b/common/platform/filesystem/file.go
-@@ -5,6 +5,7 @@ import (
- 	"io"
- 	"os"
- 	"path/filepath"
-+	"runtime"
- 
- 	"github.com/xtls/xray-core/common/buf"
- 	"github.com/xtls/xray-core/common/platform"
-@@ -61,6 +62,11 @@ func getAssetFileLocation(file string) (string, os.FileInfo, error) {
- 		return "", nil, err
- 	}
- 	path := platform.GetAssetLocation(local)
-+	if runtime.GOOS == "js" {
-+		// os.Stat is not implemented in the browser; assets are served
-+		// from memory via the NewFileReader override in main.go
-+		return path, nil, nil
-+	}
- 	info, err := os.Stat(path)
- 	if err != nil {
- 		return "", nil, err

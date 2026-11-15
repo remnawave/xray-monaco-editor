@@ -34,6 +34,7 @@ KNOWN_BAD_RESOLVES = (
     "CostObject",
     "SockoptObject",
     "quicParamsObject",
+    "WarpObject",
 )
 USED_OBJECTS = set()
 

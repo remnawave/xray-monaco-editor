@@ -264,6 +264,8 @@ def parse_type(input: str) -> dict:
 
     if (input.startswith("[") and input.endswith(")")) or input.endswith("Object"):
         name = input.split("]")[0].strip("[]")
+        if name in ("настройки Multiplex", "Multiplex 设置"):
+            name = "Multiplex"
         if name in KNOWN_BAD_RESOLVES:
             # If there is a dangling reference, monaco editor will turn off
             # all inline validation markers, as the root object has a warning.

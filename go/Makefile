@@ -27,13 +27,21 @@ assets/geosite.dat:
 	mkdir -p assets
 	cd assets && wget https://github.com/zuckerhalo/geotrim/releases/latest/download/geosite.dat
 
-wasm_exec.js:
-	mkdir -p .wasm
-	curl -o .wasm/wasm_exec.js https://raw.githubusercontent.com/golang/go/refs/heads/master/lib/wasm/wasm_exec.js
-	cp .wasm/wasm_exec.js .
+wasm_exec.js: go.mod Makefile
+	install -m 644 "$$(go env GOROOT)/lib/wasm/wasm_exec.js" $@
 
-main.wasm: assets/geoip.dat assets/geosite.dat assets/xray-patched main.go go.mod xray-wasm.patch
-	GOARCH=wasm GOOS=js go build -o main.wasm main.go
+# Prefer native Binaryen. The npm build is slower but works without a system install.
+WASM_OPT ?= $(shell command -v wasm-opt || echo 'npx --yes --package=binaryen@125.0.0 wasm-opt')
+
+main.wasm: assets/geoip.dat assets/geosite.dat assets/xray-patched main.go go.mod go.sum xray-wasm.patch overlay.go Makefile
+	go run overlay.go > assets/overlay.json
+	GOARCH=wasm GOOS=js go build -overlay=assets/overlay.json -trimpath -ldflags="-s -w -buildid=" -o assets/main.wasm main.go
+	BINARYEN_CORES=2 $(WASM_OPT) -Oz --enable-bulk-memory --enable-nontrapping-float-to-int --enable-sign-ext \
+		--strip-debug --strip-producers assets/main.wasm -o $@
+
+.PHONY: test-wasm
+test-wasm: main.wasm wasm_exec.js
+	node test-wasm.mjs
 
 assets/Xray-docs-next-main:
 	mkdir -p assets

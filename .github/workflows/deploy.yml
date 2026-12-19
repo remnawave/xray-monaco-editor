@@ -32,10 +32,14 @@ jobs:
               with:
                   go-version: '1.27'
                   check-latest: true
-            - run: cd go && make build
 
             - name: Setup Node
               uses: actions/setup-node@v4
+              with:
+                  node-version: '22'
+
+            - name: Build and test validator
+              run: make -C go test-wasm build
 
             - name: Install dependencies
               uses: bahmutov/npm-install@v1
